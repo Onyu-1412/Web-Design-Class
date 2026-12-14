@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Graphic — Onyu Kim</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <!-- Fixed navigation bar -->
+    <header id="header" class="portfolio-header">
+        <h1 class="title">
+            <a href="index.html">ONYU KIM</a>
+        </h1>
+
+        <nav id="headbar" class="portfolio-nav">
+
+            <div class="design-nav">
+            <a class="graphic" href="graphic.html">GRAPHIC</a>
+            <span class="web">WEB</span>
+            <span class="uiux">UI/UX</span>
+            </div>
+
+            <a href="about.html">ABOUT</a>
+        </nav>
+    </header>
+
+    <!-- Graphic portfolio -->
+    <main class="graphic-page">
+
+        <h1 class="GRAPHIC">GRAPHIC</h1>
+
+        <div class="project-grid">
+
+            <!-- Project 1 -->
+            <button class="project-card" data-project="avocado">
+                <div class="thumbnail-frame">
+                    <img src="type/AVOCADO_specposter.png" alt="Avocado typeface specimen poster">
+                </div>
+
+                <span class="project-caption">
+                    Typeface Design
+                </span>
+            </button>
+
+            <!-- Project 2 -->
+            <button class="project-card" data-project="menu">
+                <div class="thumbnail-frame">
+                    <img src="menu/menu(1).png" alt="Breakfast menu design">
+                </div>
+                <span class="project-caption">
+                    Menu + Logo Design
+                </span>
+            </button>
+
+        </div>
+
+    </main>
+
+
+<!-- Avocado project overlay -->
+
+    <dialog id="avocado" class="project-sheet" aria-labelledby="avocado-title">
+
+    <div class="sheet-header">
+        <span>GRAPHIC DESIGN</span>
+
+        <form method="dialog">
+            <button class="close-project" aria-label="Close project">
+                &times;
+            </button>
+        </form>
+    </div>
+
+    <div class="sheet-content">
+        <h2 id="type-title" tabindex="-1" autofocus>AVOCADO</h2>
+
+        <img src="type/AVOCADO_specposter.png" alt="Avocado typeface specimen">
+
+        <p class="project-info">Typeface Design | 2025<br>Designed with: Adobe Illustrator, Adobe InDesign, FontStruct.com<br>Category: in-class Project<br><a class="full-project" href='https://www.figma.com/deck/dmS3vdvn5r1ogmN5npQ6Lp/Onyu-Kim_Individual-Type-Design_Portfolio?node-id=1-42' target='_blank'>View Full Project</a></p>
+
+        <h3>Project Description</h3>
+
+        <p class="project-description">AVOCADO is a sans-serif display typeface inspired by the organic textures of food and the playful visual language of fruit-inspired advertising. Combining straight strokes with soft, rounded corners, the typeface aims to convey a friendly and playful character while maintaining a consistent visual structure.<br><br>
+
+        The design process began with research into existing typefaces, modular typography, and potential users, followed by three different design explorations. Drawing inspiration from the physical characteristics of an avocado, I incorporated small counters resembling avocado pits, heavier bottom strokes, and slightly irregular edges.<br><br>
+
+        Working within the pixel-based environment of FontStruct, my main challenge was to achieve an organic appearance through geometric modules. Through experimenting with letterforms and refining their proportions, I explored how individual characters could have distinctive features while maintaining a cohesive visual identity across the entire typeface.</p>
+    </div>
+
+    </dialog>
+
+
+<!-- Menu design project overlay -->
+
+    <dialog id="menu" class="project-sheet" aria-labelledby="menu-title">
+
+    <div class="sheet-header">
+        <span>GRAPHIC DESIGN</span>
+
+        <form method="dialog">
+            <button class="close-project" aria-label="Close project">
+                &times;
+            </button>
+        </form>
+    </div>
+
+    <div class="sheet-content">
+        <h2 id="menu-title" tabindex="-1" autofocus>THE FILLING STATION</h2>
+
+        <div class="menu-imgs">
+            <img src="menu/menu(1).png" alt="Menu Design(1)">
+
+            <img src="menu/menu(2).png" alt="Menu Design(2)">
+
+            <img src="menu/menu_tabletopper.png" alt="Menu Tabletopper">
+
+            <img src="menu/menu_logo.png" alt="Menu Logo">
+        </div>
+
+        <p class="project-info">Menu + Logo Design | 2025<br>Designed with: Adobe Illustrator, Adobe InDesign, Adobe Photoshop<br>Category: in-class Project<br><a class="full-project" href='https://drive.google.com/file/d/19xieLFglWXQMnV9U23LmGselDQiNlDDM/view' target='_blank'>View Full Project</a></p>
+
+        <h3>Project Description</h3>
+
+        <p class="project-description">This project explores the redesign of the menu, table topper, and logo for The Filling Station, a historic American diner in Old Towne Orange. The objective was to introduce a more contemporary visual identity while preserving the character and heritage of the restaurant.<br><br>
+
+        Through on-site observations, an interview with the restaurant manager, and research into accessible typography, I identified legibility and information hierarchy as the primary design challenges. With an extensive selection of menu items and limited physical space, my focus was on creating a layout that allows customers to navigate information intuitively without feeling visually overwhelmed.<br><br>
+
+        The final design utilizes clear typographic hierarchy, visual compartments, intentional spacing, and contrasting colors to distinguish different menu categories. Beverages and combination meals were relocated to a separate table topper to reduce visual density. Together with the redesigned logo, these elements establish a cohesive visual identity that balances accessibility, functionality, and the restaurant's existing character.</p>
+    </div>
+
+</dialog>
+
+    <script>
+
+    const projectCards = document.querySelectorAll(".project-card");
+
+    projectCards.forEach(card => {
+
+        card.addEventListener("click", () => {
+
+            const projectId = card.dataset.project;
+
+            const projectSheet = document.getElementById(projectId);
+
+            projectSheet.showModal();
+
+        });
+
+    });
+
+    </script>
+
+
+</body>
+
+</html>
